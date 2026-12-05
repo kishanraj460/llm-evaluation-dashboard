@@ -1,4 +1,4 @@
-﻿-- 1_update_scores_LLMEvalDW.sql
+sql/﻿-- 1_update_scores_LLMEvalDW.sql
 -- Loads the LLM-judge scores (Claude, 1-5 rubric, see docs/rubric.md) and judge notes into LLMEvalDW.
 -- 99 of 100 rows carry scores; HI_001 is left unscored (its score columns are NULL).
 -- Updates rows IN PLACE: DimPrompt, DimModel and all keys (PromptKey, ModelKey) are never touched,
